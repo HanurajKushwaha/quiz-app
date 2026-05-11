@@ -12,5 +12,5 @@ const labelMap = {
 
 export function DifficultyBadge({ level }: DifficultyBadgeProps) {
   const meta = labelMap[level];
-  return <span className={`rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.24em] ${meta.styles}`}>{meta.label}</span>;
+  return <span className={`rounded-full px-2 xs:px-3 py-1 text-xs font-semibold uppercase tracking-[0.24em] ${meta.styles}`}>{meta.label}</span>;
 }

@@ -17,7 +17,7 @@ export function OptionButton({ option, active, disabled, onSelect }: OptionButto
       type="button"
       disabled={disabled}
       onClick={onSelect}
-      className={`w-full rounded-3xl border px-5 py-4 text-left text-sm font-medium transition ${
+      className={`w-full rounded-2xl sm:rounded-3xl border px-3 sm:px-5 py-2 sm:py-4 text-left text-xs sm:text-sm font-medium transition ${
         active
           ? "border-cyan-400 bg-cyan-500/10 text-cyan-200"
           : "border-white/10 bg-slate-950/80 text-slate-200 hover:border-cyan-400/20 hover:bg-white/5"

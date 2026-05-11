@@ -16,16 +16,18 @@ export function QuestionCard({ question, index, total }: QuestionCardProps) {
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.45 }}
-      className="rounded-[2rem] border border-white/10 bg-slate-950/90 p-8 shadow-2xl shadow-slate-950/20"
+      className="rounded-xl sm:rounded-2xl lg:rounded-[2rem] border border-white/10 bg-slate-950/90 p-4 sm:p-6 lg:p-8 shadow-2xl shadow-slate-950/20"
     >
-      <div className="mb-6 flex items-start justify-between gap-4">
+      <div className="mb-4 sm:mb-5 lg:mb-6 flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
         <div>
           <p className="text-xs uppercase tracking-[0.26em] text-slate-500">Question {index + 1} / {total}</p>
-          <h2 className="mt-3 text-2xl font-semibold text-white">{question.topic}</h2>
+          <h2 className="mt-2 sm:mt-3 text-lg sm:text-2xl font-semibold text-white">{question.topic}</h2>
         </div>
-        <DifficultyBadge level={question.difficulty} />
+        <div className="flex-shrink-0">
+          <DifficultyBadge level={question.difficulty} />
+        </div>
       </div>
-      <p className="text-lg leading-8 text-slate-200">{question.question}</p>
+      <p className="text-sm sm:text-base lg:text-lg leading-6 sm:leading-7 lg:leading-8 text-slate-200">{question.question}</p>
     </motion.div>
   );
 }
